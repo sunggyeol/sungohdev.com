@@ -1,3 +1,4 @@
+import PolaroidStack from "@/components/PolaroidStack";
 import { MDXLayoutRenderer } from "pliny/mdx-components";
 import {
   Authors,
@@ -6,7 +7,6 @@ import {
   allNews,
 } from "contentlayer/generated";
 import { coreContent } from "pliny/utils/contentlayer";
-import Image from "@/components/Image";
 import SocialIcon from "@/components/social-icons";
 import MailIcon from "@/components/MailIcon";
 import PublicationsPreview from "@/components/PublicationsPreview";
@@ -65,20 +65,7 @@ export default function Home() {
         {/* Profile */}
         <div className="flex items-center gap-5 md:col-span-4 md:block lg:col-span-1">
           {avatar && (
-            <Image
-              src={avatar}
-              alt="avatar"
-              width={224}
-              height={224}
-              /* The box is 112px until md, 224px from md up. Spelling that out
-                 keeps the browser from falling back to the 100vw default and
-                 pulling a ~1080px render for a thumbnail-sized slot. */
-              sizes="(min-width: 768px) 224px, 112px"
-              /* Topmost image on the landing page — preload it instead of
-                 letting the lazy loader discover it after hydration. */
-              priority
-              className="h-28 w-28 shrink-0 rounded-ui bg-gray-100 object-cover md:mx-auto md:mb-4 md:h-56 md:w-56"
-            />
+            <PolaroidStack className="h-32 w-28 shrink-0 md:mx-auto md:mb-6 md:h-64 md:w-56" />
           )}
           <div className="min-w-0 md:text-center">
             <h1 className="text-xl font-bold tracking-tight text-gray-900">
