@@ -37,11 +37,6 @@ const PHOTOS = [
     caption: "Rockefeller Center · NYC",
     rot: 3,
   },
-  {
-    src: "/static/images/unprof-5.webp",
-    caption: "Monkey Forest · Bali",
-    rot: -3,
-  },
 ];
 
 const FLING = 50; // px of drag before release throws the card

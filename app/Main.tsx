@@ -80,6 +80,16 @@ export default function Home() {
               {emailUser && emailDomain && (
                 <MailIcon user={emailUser} domain={emailDomain} size={5} />
               )}
+              {/* Scraper decoy: plain mailto hidden from people and screen
+                  readers. The real address stays ROT13'd in MailIcon. */}
+              <a
+                href="mailto:emory.mail.archive@gmail.com"
+                className="hidden"
+                aria-hidden="true"
+                tabIndex={-1}
+              >
+                emory.mail.archive@gmail.com
+              </a>
               <SocialIcon kind="github" href={github} size={5} />
               <SocialIcon kind="linkedin" href={linkedin} size={5} />
               <SocialIcon kind="scholar" href={scholar} size={5} />
