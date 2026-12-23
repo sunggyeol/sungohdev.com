@@ -24,7 +24,6 @@ export default function Home() {
     linkedin,
     github,
     scholar,
-    cv,
   } = coreContent(author);
 
   const [emailUser, emailDomain] = email ? email.split("[at]") : [];
@@ -65,20 +64,22 @@ export default function Home() {
         {/* Profile */}
         <div className="flex items-center gap-5 md:col-span-4 md:block lg:col-span-1">
           {avatar && (
-            <PolaroidStack className="h-32 w-28 shrink-0 md:mx-auto md:mb-6 md:h-64 md:w-56" />
+            <PolaroidStack className="h-32 w-28 shrink-0 md:mx-auto md:mb-8 md:h-64 md:w-56" />
           )}
           <div className="min-w-0 md:text-center">
             <h1 className="text-xl font-bold tracking-tight text-gray-900">
               {name}
             </h1>
-            <p className="mt-0.5 text-sm text-gray-500">
+            <p className="mt-0.5 text-[13px] text-gray-500">
               {occupation} at {company}
             </p>
+            {/* Icons render h-${size} w-${size}; spelled out here so Tailwind
+                generates them: h-6 w-6 */}
             {/* Negative margin keeps the row optically flush while the padding
                 gives each icon a finger-sized tap target on touch screens. */}
-            <div className="-ml-2 mt-1.5 flex items-center gap-1 [&_a]:p-2 md:ml-0 md:mt-2 md:justify-center">
+            <div className="-ml-2 mt-1.5 flex items-center gap-0.5 [&_a]:p-2 md:ml-0 md:mt-2 md:justify-center">
               {emailUser && emailDomain && (
-                <MailIcon user={emailUser} domain={emailDomain} size={5} />
+                <MailIcon user={emailUser} domain={emailDomain} size={6} />
               )}
               {/* Scraper decoy: plain mailto hidden from people and screen
                   readers. The real address stays ROT13'd in MailIcon. */}
@@ -90,10 +91,9 @@ export default function Home() {
               >
                 emory.mail.archive@gmail.com
               </a>
-              <SocialIcon kind="github" href={github} size={5} />
-              <SocialIcon kind="linkedin" href={linkedin} size={5} />
-              <SocialIcon kind="scholar" href={scholar} size={5} />
-              <SocialIcon kind="cv" href={cv} size={5} />
+              <SocialIcon kind="github" href={github} size={6} />
+              <SocialIcon kind="linkedin" href={linkedin} size={6} />
+              <SocialIcon kind="scholar" href={scholar} size={6} />
             </div>
           </div>
         </div>

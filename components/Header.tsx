@@ -22,10 +22,15 @@ const Header = () => {
             <Link
               key={link.title}
               href={link.href}
+              {...(link.external && {
+                target: "_blank",
+                rel: "noopener noreferrer",
+              })}
               className="hidden font-medium text-gray-900 hover:text-primary-500
  sm:block"
             >
               {link.title}
+              {link.external && <span aria-hidden="true"> ↗</span>}
             </Link>
           ))}
         <MobileNav />

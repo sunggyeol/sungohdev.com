@@ -5,37 +5,32 @@ import Image from "next/image";
 
 // Top of the stack first. rot = resting tilt in degrees.
 const PHOTOS = [
-  { src: "/static/images/profile.webp", caption: "Hi, I'm Sung 👋", rot: -3 },
+  { src: "/static/images/profile.webp", caption: "Hi, I'm Sung 👋", rot: -2 },
   {
     src: "/static/images/prof-1.webp",
     caption: "CHI 2026 · Barcelona",
-    rot: 4,
+    rot: 2,
   },
   {
     src: "/static/images/unprof-1.webp",
     caption: "Casa Milà · Barcelona",
-    rot: -5,
+    rot: -3,
   },
   {
     src: "/static/images/prof-2.webp",
     caption: "Graduation · Virginia Tech",
-    rot: 2,
+    rot: 3,
   },
   { src: "/static/images/unprof-2.webp", caption: "Go Hokies!", rot: -2 },
   {
     src: "/static/images/prof-3.webp",
     caption: "IEEE VIS 2026 · Boston",
-    rot: 5,
+    rot: 2,
   },
   {
     src: "/static/images/unprof-4.webp",
     caption: "CSCW 2025 · Bergen, Norway",
-    rot: -4,
-  },
-  {
-    src: "/static/images/unprof-3.webp",
-    caption: "Rockefeller Center · NYC",
-    rot: 3,
+    rot: -3,
   },
 ];
 
