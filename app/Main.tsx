@@ -24,6 +24,7 @@ export default function Home() {
     linkedin,
     github,
     scholar,
+    cv,
   } = coreContent(author);
 
   const [emailUser, emailDomain] = email ? email.split("[at]") : [];
@@ -94,6 +95,10 @@ export default function Home() {
               <SocialIcon kind="github" href={github} size={6} />
               <SocialIcon kind="linkedin" href={linkedin} size={6} />
               <SocialIcon kind="scholar" href={scholar} size={6} />
+              {/* Phones have no header nav, so the CV lives here below sm. */}
+              <span className="flex sm:hidden">
+                <SocialIcon kind="cv" href={cv} size={6} />
+              </span>
             </div>
           </div>
         </div>
